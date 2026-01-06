@@ -1,0 +1,5 @@
+digraph moddeps {
+  rankdir=LR;
+  node [shape=box, fontname=monospace];
+  "max929x" [style=bold];
+}

@@ -1,0 +1,9 @@
+{
+  "DATASETS_ROOT": "/home/slamcore/data/datasets",
+  "DATASET": "20240911_automated_testing_office_sequence",
+  "DATASET_LOOP": 1,
+  "DATASET_TIME_SCALE": 1.0,
+  "ENABLE_QR_SCANNING": 0
+}
+
+

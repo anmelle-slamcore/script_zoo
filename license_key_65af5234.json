@@ -1,0 +1,19 @@
+{
+    "Version": "1.0.0",
+    "Signature": "jgisUJ2PJGpj0g3rLn3GRIxIm19Pm9NXxaAJpeJdVM3mCsU2TmynW6/21yPr8WBBaCqPCke2DQ2JU6DEo7UGCg==",
+    "Payload": {
+        "Version": "1.0.0",
+        "OnlineAPIEnabled": false,
+        "TelemetryEnabled": false,
+        "Type": "Offline",
+        "CameraSerial": [
+            "0HAWK00JP5B0006........."
+        ],
+        "ExpirationDate": {
+            "Year": 2026,
+            "Month": 3,
+            "Day": 1
+        },
+        "LicenseKey": "not-applicable"
+    }
+}

@@ -1,0 +1,15 @@
+{
+  "Version": "1.0.0",
+  "Base":
+  {
+    "Readers":
+    {
+      "Property":
+      {
+        "AccelRate": 400,
+        "GyroRate": 400
+      }    
+    }
+  }
+}
+

@@ -1,0 +1,7 @@
+digraph moddeps {
+  rankdir=LR;
+  node [shape=box, fontname=monospace];
+  "bmi088" [style=bold];
+  "bmi088" -> "kfifo_buf";
+  "bmi088" -> "max929x" [style=dashed];
+}
